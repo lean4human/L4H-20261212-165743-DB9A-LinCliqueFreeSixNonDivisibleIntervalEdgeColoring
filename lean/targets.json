@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-165743-DB9A-LinCliqueFreeSixNonDivisibleIntervalEdgeColoring",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 2$ with $3\\nmid n$, let\n\n$$B(n)=\\begin{cases}1 & n=2,\\\\4 & n=4,\\\\\\lfloor(5n-9)/3\\rfloor & n\\ne 2,4.\\end{cases}$$\n\nEvery interval edge-coloring of a finite simple graph on exactly $n$ vertices with at least one edge and no clique on seven vertices has span at most $B(n)$. At each such order $n$, some graph satisfying these conditions admits an interval edge-coloring of span $B(n)$. Equivalently, $M_6(n)=B(n)$ for $n\\equiv 1,2\\pmod{3}$.",
+          "title": "Lin’s interval edge-coloring span for seven-clique-free graphs at orders indivisible by three",
+          "value": "The answer determines the maximum span for the remaining non-divisible orders when the clique number is at most six, including the exceptional orders two and four."
+        },
+        "zh": {
+          "statement": "对每个满足 $3\\nmid n$ 的整数 $n\\ge 2$，令\n\n$$B(n)=\\begin{cases}1 & n=2,\\\\4 & n=4,\\\\\\lfloor(5n-9)/3\\rfloor & n\\ne 2,4.\\end{cases}$$\n\n任何恰有 $n$ 个顶点、至少有一条边且不含七顶点团的有限简单图，其任意区间边染色的跨度至多为 $B(n)$。对每个这样的阶数，都存在满足这些条件的图，具有跨度为 $B(n)$ 的区间边染色。等价地，当 $n\\equiv1,2\\pmod{3}$ 时，$M_6(n)=B(n)$。",
+          "title": "Lin 的无七团图区间边染色最大跨度问题（剩余非整除情形）",
+          "value": "本题确定团数至多为六时剩余非整除阶数的最大跨度，包括二阶和四阶两个例外。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yu-Chia Lin"
+        ],
+        "locator": "Section 11, concluding perspective, printed page 31. The final paragraph asks for the remaining nondivisible cases of the clique-restricted maximum span.",
+        "path": "README.md",
+        "prior_credit": "Yu-Chia Lin posed the general non-divisible maximum-span question and proved Theorem 10.2. Trureturing contributors prove the restricted answer for graphs with clique number at most six at the cited revision. Their all-order result combines a rounded Turán upper bound with a symbolic construction at multiples of three, a pendant-edge extension following Lin’s Corollary 10.6, a four-clique attachment, and the witnesses at orders two and four.",
+        "revision": "8b2a3fd8a096d5b07683a1a48095ab1c913d0b94",
+        "sha256": "087d4031bca3935a6167a76cce6acba7bd5dc3bbb900db24fec7af059177ce1d"
+      },
+      "state": "preparing",
+      "target_digest": "a653b3e50395064ef2801444cf61ae7a0a3afb478d714124d944f7fcef556e59"
+    }
+  }
 }
